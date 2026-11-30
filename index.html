@@ -1,40 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="es" class="scroll-smooth">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Daniel Beteta - Especialista en Odoo e Infraestructura</title>
+    <title>Luis Daniel Beteta Rodríguez | Desarrollador Odoo ERP</title>
+
     <script src="https://cdn.tailwindcss.com"></script>
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f8fafc; /* slate-50 */
-            color: #334155; /* slate-700 */
+            background-color: #f8fafc;
+            color: #334155;
         }
+
         .section-title {
-            color: #0f172a; /* slate-900 */
+            color: #0f172a;
         }
+
         .card {
             background-color: #ffffff;
             border-radius: 0.75rem;
-            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+            box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1),
+                        0 2px 4px -2px rgb(0 0 0 / 0.1);
+            transition: transform 0.2s ease-in-out,
+                        box-shadow 0.2s ease-in-out;
         }
+
         .card:hover {
             transform: translateY(-5px);
-            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1),
+                        0 4px 6px -4px rgb(0 0 0 / 0.1);
         }
+
         .tag {
-            background-color: #e2e8f0; /* slate-200 */
-            color: #475569; /* slate-600 */
+            background-color: #e2e8f0;
+            color: #475569;
             padding: 0.25rem 0.75rem;
             border-radius: 9999px;
             font-size: 0.875rem;
             font-weight: 500;
         }
+
         .timeline::before {
             content: '';
             position: absolute;
@@ -43,145 +55,358 @@
             top: 0;
             bottom: 0;
             width: 2px;
-            background-color: #cbd5e1; /* slate-300 */
+            background-color: #cbd5e1;
         }
+
         @media (max-width: 768px) {
             .timeline::before {
                 left: 1.25rem;
             }
         }
+
+        @media print {
+            header, footer, button, #hero a, #contacto a {
+                display: none !important;
+            }
+
+            body {
+                background: white;
+            }
+
+            .card {
+                box-shadow: none;
+                border: 1px solid #ddd;
+                break-inside: avoid;
+            }
+
+            section {
+                margin-bottom: 24px !important;
+            }
+
+            .timeline::before {
+                display: none;
+            }
+        }
     </style>
 </head>
+
 <body class="antialiased">
 
-    <!-- Header -->
+    <!-- HEADER -->
+
     <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
-        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+        <nav class="container mx-auto px-6 py-4 flex flex-wrap gap-4 justify-between items-center">
+
             <div class="text-2xl font-bold text-slate-800">
                 Daniel Beteta
             </div>
-            <div class="hidden md:flex space-x-8">
-                <a href="#experiencia" class="text-slate-600 hover:text-blue-600 transition-colors">Experiencia</a>
-                <a href="#competencias" class="text-slate-600 hover:text-blue-600 transition-colors">Competencias</a>
-                <a href="#proyectos" class="text-slate-600 hover:text-blue-600 transition-colors">Proyectos</a>
-                <a href="#herramientas" class="text-slate-600 hover:text-blue-600 transition-colors">Herramientas</a>
-                <a href="#contacto" class="text-slate-600 hover:text-blue-600 transition-colors">Contacto</a>
+
+            <div class="flex flex-wrap gap-4 text-sm">
+                <a href="#experiencia" class="text-slate-600 hover:text-blue-600 transition-colors">
+                    Experiencia
+                </a>
+
+                <a href="#competencias" class="text-slate-600 hover:text-blue-600 transition-colors">
+                    Competencias
+                </a>
+
+                <a href="#proyectos" class="text-slate-600 hover:text-blue-600 transition-colors">
+                    Proyectos
+                </a>
+
+                <a href="#herramientas" class="text-slate-600 hover:text-blue-600 transition-colors">
+                    Herramientas
+                </a>
+
+                <a href="#contacto" class="text-slate-600 hover:text-blue-600 transition-colors">
+                    Contacto
+                </a>
             </div>
-            <div class="md:hidden">
-                <!-- Mobile menu button could be added here -->
-            </div>
+
         </nav>
     </header>
 
-    <!-- Main Content -->
     <main class="container mx-auto px-6 py-12 md:py-20">
 
-        <!-- Hero Section -->
+        <!-- PERFIL PROFESIONAL -->
+
         <section id="hero" class="flex flex-col md:flex-row items-center mb-20 md:mb-28">
+
             <div class="md:w-1/3 text-center md:text-left mb-8 md:mb-0">
-                <img src="https://placehold.co/400x400/e2e8f0/334155?text=DB" alt="Daniel Beteta" class="w-48 h-48 md:w-64 md:h-64 rounded-full mx-auto md:mx-0 shadow-lg">
+
+                <img
+                    src="https://placehold.co/400x400/e2e8f0/334155?text=DB"
+                    alt="Iniciales de Luis Daniel Beteta Rodríguez"
+                    class="w-48 h-48 md:w-64 md:h-64 rounded-full mx-auto md:mx-0 shadow-lg"
+                >
+
             </div>
+
             <div class="md:w-2/3 md:pl-12">
-                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">Daniel Beteta</h1>
-                <h2 class="text-xl md:text-2xl font-semibold text-blue-600 mb-6">Especialista en Odoo e Infraestructura | Desarrollador FullStack</h2>
+
+                <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">
+                    Luis Daniel Beteta Rodríguez
+                </h1>
+
+                <h2 class="text-xl md:text-2xl font-semibold text-blue-600 mb-6">
+                    Desarrollador Odoo ERP | Ingeniero en Computación | Full Stack Developer
+                </h2>
+
                 <p class="text-lg text-slate-600 mb-8 leading-relaxed">
-                    Ingeniero en Computación orientado a resultados, experto en la gestión y despliegue de infraestructura tecnológica de alto rendimiento y en la implementación, personalización y administración de Odoo (v11-18).
+                    Especializado en desarrollo de módulos, integraciones,
+                    soporte técnico y automatización de procesos empresariales
+                    en Odoo Community y Enterprise. Experiencia en análisis
+                    funcional, infraestructura Linux y Odoo.sh. Disponible
+                    para colaboraciones remotas por horas, proyectos y
+                    atención de tickets.
                 </p>
+
                 <div class="flex items-center justify-center md:justify-start space-x-4">
-                    <a href="https://linkedin.com/in/luis-daniel-beteta-rodriguez-315349141" target="_blank" class="text-slate-500 hover:text-blue-600 transition-colors">
-                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+
+                    <a
+                        href="https://linkedin.com/in/luis-daniel-beteta-rodriguez-315349141"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-slate-500 hover:text-blue-600 transition-colors"
+                        aria-label="LinkedIn"
+                    >
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"></path>
+                        </svg>
                     </a>
-                    <a href="#contacto" class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-blue-700 transition-all transform hover:scale-105">
+
+                    <a
+                        href="#contacto"
+                        class="bg-blue-600 text-white font-semibold py-3 px-8 rounded-lg shadow-md hover:bg-blue-700 transition-all transform hover:scale-105"
+                    >
                         Contactar
                     </a>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Experiencia Section -->
+        <!-- EXPERIENCIA PROFESIONAL -->
+
         <section id="experiencia" class="mb-20 md:mb-28 scroll-mt-20">
-            <h2 class="section-title text-3xl font-bold text-center mb-12">Experiencia Relevante</h2>
+
+            <h2 class="section-title text-3xl font-bold text-center mb-12">
+                Experiencia Relevante
+            </h2>
+
             <div class="relative max-w-3xl mx-auto timeline">
-                
-                <!-- KenoCia -->
+
+                <!-- KENOCIA -->
+
                 <div class="mb-8 flex justify-between md:items-center w-full">
+
                     <div class="hidden md:block w-5/12"></div>
+
                     <div class="z-20 flex items-center bg-blue-600 shadow-xl w-10 h-10 rounded-full">
-                        <svg class="w-6 h-6 mx-auto text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+
+                        <svg class="w-6 h-6 mx-auto text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                            ></path>
+                        </svg>
+
                     </div>
+
                     <div class="w-full md:w-5/12">
+
                         <div class="card p-6">
-                            <p class="text-sm font-semibold text-slate-500 mb-1">Ene 2022 – Actualidad</p>
-                            <h3 class="font-bold text-xl text-slate-800">Especialista en Odoo e Infraestructura / Desarrollador FullStack</h3>
-                            <p class="text-md font-semibold text-blue-600 mb-3">KenoCia</p>
-                            <ul class="list-disc list-inside text-slate-600 space-y-1 text-sm">
-                                <li>Implementación, configuración y personalización de Odoo ERP (versiones 11 a 18).</li>
-                                <li>Desarrollo de módulos personalizados en Python y XML (QWeb).</li>
-                                <li>Integración de Odoo con sistemas externos y automatización de flujos empresariales.</li>
-                                <li>Administración y despliegue de entornos Odoo en servidores Linux (Ubuntu/Debian).</li>
-                                <li>Configuración y optimización de bases de datos PostgreSQL.</li>
-                                <li>Implementación y mantenimiento de infraestructura VPS, dominios, SSL y servicios de correo.</li>
-                                <li>Soporte técnico y administración de servidores en la nube (AWS, DigitalOcean, Contabo).</li>
-                                <li>Participación en proyectos de transformación digital para PYMES.</li>
+
+                            <p class="text-sm font-semibold text-slate-500 mb-1">
+                                Enero 2022 – Actualidad
+                            </p>
+
+                            <h3 class="font-bold text-xl text-slate-800">
+                                Gerente de Software / CTO y cofundador / Desarrollador Odoo
+                            </h3>
+
+                            <p class="text-md font-semibold text-blue-600 mb-3">
+                                KenoCia
+                            </p>
+
+                            <ul class="list-disc list-inside text-slate-600 space-y-2 text-sm">
+
+                                <li>
+                                    Implementación y personalización de Odoo ERP,
+                                    versiones 11 a 18; exploración de versiones posteriores.
+                                </li>
+
+                                <li>
+                                    Desarrollo de módulos personalizados utilizando
+                                    Python, XML, QWeb, JavaScript y OWL.
+                                </li>
+
+                                <li>
+                                    Resolución de incidencias, mantenimiento y
+                                    análisis de requerimientos empresariales.
+                                </li>
+
+                                <li>
+                                    Integraciones API, automatizaciones,
+                                    operaciones multiempresa y reportes personalizados.
+                                </li>
+
+                                <li>
+                                    Desarrollo y soporte en ventas, compras,
+                                    inventarios, contabilidad, POS, nómina y manufactura.
+                                </li>
+
+                                <li>
+                                    Administración de Odoo.sh, Linux, PostgreSQL,
+                                    VPS, Nginx, SSL y respaldos.
+                                </li>
+
+                                <li>
+                                    Coordinación de proyectos tecnológicos y
+                                    estructuración de procesos empresariales.
+                                </li>
+
                             </ul>
+
                         </div>
+
                     </div>
+
                 </div>
 
-                <!-- Freelance -->
+                <!-- FREELANCE -->
+
                 <div class="mb-8 flex justify-between md:flex-row-reverse md:items-center w-full">
+
                     <div class="hidden md:block w-5/12"></div>
-                     <div class="z-20 flex items-center bg-blue-600 shadow-xl w-10 h-10 rounded-full">
-                        <svg class="w-6 h-6 mx-auto text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+
+                    <div class="z-20 flex items-center bg-blue-600 shadow-xl w-10 h-10 rounded-full">
+
+                        <svg class="w-6 h-6 mx-auto text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M13 10V3L4 14h7v7l9-11h-7z"
+                            ></path>
+                        </svg>
+
                     </div>
+
                     <div class="w-full md:w-5/12">
+
                         <div class="card p-6">
-                            <p class="text-sm font-semibold text-slate-500 mb-1">2020 – 2021</p>
-                            <h3 class="font-bold text-xl text-slate-800">Administrador de Infraestructura y Soporte Técnico</h3>
-                            <p class="text-md font-semibold text-blue-600 mb-3">Freelance / Proyectos Externos</p>
-                             <ul class="list-disc list-inside text-slate-600 space-y-1 text-sm">
-                                <li>Instalación, configuración y mantenimiento de servidores dedicados y virtuales (VPS).</li>
-                                <li>Administración de redes locales, routers, VPN y políticas de seguridad.</li>
-                                <li>Gestión de bases de datos SQL Server, PostgreSQL, Oracle y MySQL.</li>
-                                <li>Implementación de servicios web, DNS, correo corporativo y copias de seguridad automáticas.</li>
-                                <li>Monitoreo del rendimiento de servidores y automatización de tareas administrativas.</li>
+
+                            <p class="text-sm font-semibold text-slate-500 mb-1">
+                                2020 – 2021
+                            </p>
+
+                            <h3 class="font-bold text-xl text-slate-800">
+                                Administrador de Infraestructura y Soporte Técnico
+                            </h3>
+
+                            <p class="text-md font-semibold text-blue-600 mb-3">
+                                Freelance / Proyectos Externos
+                            </p>
+
+                            <ul class="list-disc list-inside text-slate-600 space-y-2 text-sm">
+
+                                <li>
+                                    Instalación, configuración y mantenimiento
+                                    de servidores dedicados y virtuales.
+                                </li>
+
+                                <li>
+                                    Administración de redes locales, routers,
+                                    VPN y políticas de seguridad.
+                                </li>
+
+                                <li>
+                                    Gestión de bases de datos SQL Server,
+                                    PostgreSQL, Oracle y MySQL.
+                                </li>
+
+                                <li>
+                                    Implementación de servicios web, DNS,
+                                    correo corporativo y respaldos automáticos.
+                                </li>
+
+                                <li>
+                                    Monitoreo del rendimiento de servidores
+                                    y automatización de tareas administrativas.
+                                </li>
+
                             </ul>
+
                         </div>
+
                     </div>
+
                 </div>
 
             </div>
+
         </section>
 
+        <!-- COMPETENCIAS TÉCNICAS -->
 
-        <!-- Competencias Técnicas Section -->
         <section id="competencias" class="mb-20 md:mb-28 scroll-mt-20">
-            <h2 class="section-title text-3xl font-bold text-center mb-12">Competencias Técnicas</h2>
+
+            <h2 class="section-title text-3xl font-bold text-center mb-12">
+                Competencias Técnicas
+            </h2>
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
                 <div class="card p-6">
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Odoo ERP</h3>
+
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">
+                        Odoo ERP
+                    </h3>
+
                     <div class="flex flex-wrap gap-2">
-                        <span class="tag">Versiones 11-18</span>
-                        <span class="tag">Community & Enterprise</span>
+
+                        <span class="tag">Odoo 11–18</span>
+                        <span class="tag">Odoo 19/20 (exploración)</span>
+                        <span class="tag">Community / Enterprise</span>
                         <span class="tag">Python</span>
+                        <span class="tag">ORM Odoo</span>
                         <span class="tag">XML / QWeb</span>
-                        <span class="tag">OWL</span>
-                        <span class="tag">JavaScript</span>
+                        <span class="tag">OWL / JavaScript</span>
+                        <span class="tag">API REST</span>
+                        <span class="tag">PostgreSQL</span>
+                        <span class="tag">Ventas / Compras</span>
+                        <span class="tag">Inventario / GS1</span>
                         <span class="tag">Contabilidad</span>
-                        <span class="tag">Ventas</span>
-                        <span class="tag">Inventario</span>
-                        <span class="tag">RRHH</span>
-                        <span class="tag">Reportes</span>
-                        <span class="tag">Automatizaciones</span>
+                        <span class="tag">POS</span>
+                        <span class="tag">MRP</span>
+                        <span class="tag">Nómina / RRHH</span>
+                        <span class="tag">Multiempresa</span>
+                        <span class="tag">Odoo.sh</span>
+                        <span class="tag">Reportes PDF / Excel</span>
+
                     </div>
+
                 </div>
-                 <div class="card p-6">
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Infraestructura</h3>
+
+                <div class="card p-6">
+
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">
+                        Infraestructura
+                    </h3>
+
                     <div class="flex flex-wrap gap-2">
+
                         <span class="tag">Ubuntu Server / Debian</span>
                         <span class="tag">Nginx / Apache</span>
                         <span class="tag">Docker</span>
-                        <span class="tag">VPS (AWS, DigitalOcean)</span>
+                        <span class="tag">AWS</span>
+                        <span class="tag">DigitalOcean</span>
+                        <span class="tag">VPS</span>
                         <span class="tag">VPN & Firewalls</span>
                         <span class="tag">SSL / DNS</span>
                         <span class="tag">Backups</span>
@@ -189,112 +414,396 @@
                         <span class="tag">MySQL</span>
                         <span class="tag">Oracle</span>
                         <span class="tag">SQL Server</span>
+
                     </div>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Proyectos Destacados Section -->
+        <!-- PROYECTOS DESTACADOS -->
+
         <section id="proyectos" class="mb-20 md:mb-28 scroll-mt-20">
-            <h2 class="section-title text-3xl font-bold text-center mb-12">Proyectos Destacados</h2>
+
+            <h2 class="section-title text-3xl font-bold text-center mb-12">
+                Proyectos Destacados
+            </h2>
+
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
                 <div class="card p-6">
-                    <h3 class="font-bold text-xl text-slate-800 mb-2">Implementación Odoo 17</h3>
-                    <p class="text-slate-600">Para empresas comerciales, abarcando Inventario, Ventas y Contabilidad.</p>
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Integración Biométrica
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Conexión de dispositivos ZKTeco y BioTime con Odoo
+                        para sincronización de empleados y asistencias.
+                    </p>
+
                 </div>
+
                 <div class="card p-6">
-                    <h3 class="font-bold text-xl text-slate-800 mb-2">Automatización de Facturación</h3>
-                    <p class="text-slate-600">Desarrollo de scripts en Python para optimizar procesos administrativos en Odoo.</p>
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Localización Fiscal
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Personalización de facturación fiscal, CAI
+                        y reportes tributarios en Honduras.
+                    </p>
+
                 </div>
+
                 <div class="card p-6">
-                    <h3 class="font-bold text-xl text-slate-800 mb-2">Infraestructura VPS HA</h3>
-                    <p class="text-slate-600">Despliegue de infraestructura con alta disponibilidad para soluciones ERP críticas.</p>
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        POS Personalizado
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Adecuaciones operativas y fiscales,
+                        cierres y gestión de fondos.
+                    </p>
+
                 </div>
-                 <div class="card p-6">
-                    <h3 class="font-bold text-xl text-slate-800 mb-2">Optimización PostgreSQL</h3>
-                    <p class="text-slate-600">Ajuste de rendimiento en bases de datos para entornos productivos de Odoo.</p>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Logística y Giras
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Gestión de distribución, liquidaciones,
+                        inventarios y comisiones.
+                    </p>
+
                 </div>
-                 <div class="card p-6">
-                    <h3 class="font-bold text-xl text-slate-800 mb-2">Reportes QWeb a Medida</h3>
-                    <p class="text-slate-600">Diseño y personalización de informes y carnets de empleados.</p>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Escaneo GS1
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Lectura de códigos de barras y gestión de lotes
+                        en operaciones de inventario.
+                    </p>
+
                 </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Nómina y Asistencia
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Automatización de reglas salariales, turnos,
+                        horas extras y control de asistencia.
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Operaciones Multiempresa
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Flujos intercompañía de compras,
+                        ventas y transferencias.
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Manufactura y Costos
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Configuración de listas de materiales,
+                        centros de trabajo y costos en destino.
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Reportes Personalizados
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Diseño de informes QWeb, documentos PDF
+                        y exportaciones Excel.
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Control de Precios
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Diseño de flujos de aprobación y restricciones
+                        de edición de precios (en desarrollo).
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl text-slate-800 mb-2">
+                        Infraestructura ERP
+                    </h3>
+
+                    <p class="text-slate-600">
+                        Despliegue y mantenimiento de Odoo en Linux,
+                        optimización PostgreSQL y Odoo.sh.
+                    </p>
+
+                </div>
+
             </div>
+
         </section>
 
-        <!-- Herramientas y Metodologías Section -->
+        <!-- HERRAMIENTAS Y METODOLOGÍAS -->
+
         <section id="herramientas" class="mb-20 md:mb-28 scroll-mt-20">
-            <h2 class="section-title text-3xl font-bold text-center mb-12">Herramientas y Metodologías</h2>
+
+            <h2 class="section-title text-3xl font-bold text-center mb-12">
+                Herramientas y Metodologías
+            </h2>
+
             <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+
                 <div class="card p-6">
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Tecnologías Adicionales</h3>
+
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">
+                        Tecnologías Adicionales
+                    </h3>
+
                     <div class="flex flex-wrap gap-2">
+
                         <span class="tag">Git</span>
                         <span class="tag">GitHub</span>
                         <span class="tag">VS Code</span>
                         <span class="tag">pgAdmin</span>
                         <span class="tag">Docker Compose</span>
                         <span class="tag">SSH</span>
+
                     </div>
+
                 </div>
+
                 <div class="card p-6">
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Modalidad de Trabajo</h3>
+
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">
+                        Modalidad de Trabajo
+                    </h3>
+
                     <p class="text-slate-600">
-                        Experiencia trabajando en entornos remotos y colaborativos, utilizando herramientas de gestión como Trello, Jira y GitHub Projects.
+                        Colaboración remota por tickets, proyectos,
+                        bolsas de horas y entregables. Gestión de versiones
+                        con Git y trabajo en entornos de desarrollo,
+                        pruebas y producción.
                     </p>
+
                 </div>
+
             </div>
+
         </section>
 
-        <!-- Formación y Contacto -->
+        <!-- FORMACIÓN ACADÉMICA E IDIOMAS -->
+
+        <section id="formacion" class="mb-20 scroll-mt-20">
+
+            <h2 class="section-title text-3xl font-bold text-center mb-8">
+                Formación e Idiomas
+            </h2>
+
+            <div class="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto">
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl mb-2">
+                        Ingeniería en Computación
+                    </h3>
+
+                    <p>
+                        Universidad Tecnológica de Honduras (UTH)
+                    </p>
+
+                </div>
+
+                <div class="card p-6">
+
+                    <h3 class="font-bold text-xl mb-2">
+                        Idiomas
+                    </h3>
+
+                    <p>Español: dominio completo.</p>
+
+                    <p>
+                        Inglés: técnico, orientado a documentación
+                        y desarrollo de software.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CONTACTO -->
+
         <section id="contacto" class="scroll-mt-20">
-             <div class="bg-slate-800 text-white rounded-xl p-8 md:p-12 text-center">
-                <h2 class="text-3xl font-bold mb-4">Hablemos</h2>
+
+            <div class="bg-slate-800 text-white rounded-xl p-8 md:p-12 text-center">
+
+                <h2 class="text-3xl font-bold mb-4">
+                    Hablemos
+                </h2>
+
                 <p class="max-w-2xl mx-auto mb-8 text-slate-300">
-                    Estoy disponible para oportunidades freelance y colaboraciones en proyectos. Si tienes una idea o un desafío, me encantaría conversar.
+                    Disponible para desarrollo y soporte Odoo remoto
+                    desde Honduras, por proyectos, tickets o bolsas de horas.
+                    Disponibilidad parcial de lunes a viernes
+                    (20–30 horas semanales) o sábados según acuerdo.
                 </p>
+
                 <div class="flex flex-col md:flex-row items-center justify-center gap-6">
+
                     <div class="flex items-center gap-3">
-                        <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
-                        <span id="emailText">luisbeteta.kenocia@gmail.com</span>
+
+                        <svg class="w-6 h-6 text-blue-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                stroke-linecap="round"
+                                stroke-linejoin="round"
+                                stroke-width="2"
+                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"
+                            ></path>
+                        </svg>
+
+                        <span id="emailText">
+                            luisd.beteta10@gmail.com
+                        </span>
+
                     </div>
-                    <button onclick="copyEmail()" class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold py-2 px-4 rounded-lg transition-colors text-sm">
+
+                    <button
+                        onclick="copyEmail()"
+                        class="bg-slate-700 hover:bg-slate-600 text-slate-200 font-semibold py-2 px-4 rounded-lg transition-colors text-sm"
+                    >
                         Copiar Email
                     </button>
+
                 </div>
-                <div id="copy-message" class="mt-4 text-green-400 opacity-0 transition-opacity duration-300">¡Email copiado!</div>
+
+                <div
+                    id="copy-message"
+                    class="mt-4 text-green-400 opacity-0 transition-opacity duration-300"
+                >
+                    ¡Email copiado!
+                </div>
+
+                <div class="mt-8 flex flex-wrap justify-center gap-4">
+
+                    <a
+                        href="mailto:luisd.beteta10@gmail.com"
+                        class="bg-blue-600 px-5 py-3 rounded-lg font-semibold"
+                    >
+                        Enviar correo
+                    </a>
+
+                    <a
+                        href="https://wa.me/50431735559"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="bg-slate-700 px-5 py-3 rounded-lg"
+                    >
+                        WhatsApp
+                    </a>
+
+                    <a
+                        href="https://ldbeteta0001.github.io/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="bg-slate-700 px-5 py-3 rounded-lg"
+                    >
+                        Sitio web
+                    </a>
+
+                </div>
+
             </div>
+
         </section>
 
     </main>
 
-    <!-- Footer -->
+    <!-- FOOTER -->
+
     <footer class="bg-slate-100 mt-20">
+
         <div class="container mx-auto px-6 py-6 text-center text-slate-500">
-            <p>&copy; 2025 Daniel Beteta. Todos los derechos reservados.</p>
+
+            <p>
+                &copy; 2026 Luis Daniel Beteta Rodríguez.
+                Todos los derechos reservados.
+            </p>
+
         </div>
+
     </footer>
-    
+
+    <!-- JAVASCRIPT -->
+
     <script>
-        // Simple script to copy email to clipboard
+
         function copyEmail() {
-            const emailText = document.getElementById('emailText').innerText;
+
+            const emailText = document
+                .getElementById('emailText')
+                .innerText.trim();
+
             const tempInput = document.createElement('input');
+
             tempInput.value = emailText;
+
             document.body.appendChild(tempInput);
+
             tempInput.select();
+
             document.execCommand('copy');
+
             document.body.removeChild(tempInput);
 
-            // Show confirmation message
             const message = document.getElementById('copy-message');
+
             message.style.opacity = '1';
+
             setTimeout(() => {
                 message.style.opacity = '0';
             }, 2000);
+
         }
+
     </script>
+
 </body>
 </html>
-
-
-
